@@ -24,7 +24,7 @@ Model Context Protocol servers that expose public APIs as AI-consumable tools �
 |------|-------------|-------|------|
 | [home-energy](https://github.com/ezar/home-energy) | Private electricity dashboard — real smart meter data via Datadis API + hourly PVPC prices from Red Eléctrica, bill estimator with tax breakdown, anomaly detection | Next.js 14 · Supabase · Recharts | [↗](https://home-energy-sand.vercel.app) |
 | [feedwise](https://github.com/ezar/feedwise) | RSS/feed reader with AI summaries and Cloudflare Worker background sync | Next.js · Supabase · Cloudflare | [↗](https://feedwise-henna.vercel.app) |
-| [beat-painter](https://github.com/ezar/beat-painter) | Paint with your voice — mic input drives 7 visual modes (bubbles, waves, stars, petals, rain, galaxy, lava) in real time | React · Web Audio API · Canvas 2D · PWA | — |
+| [beat-painter](https://github.com/ezar/beat-painter) | Paint with your voice — mic input drives 7 visual modes (bubbles, waves, stars, petals, rain, galaxy, lava) in real time | React · Web Audio API · Canvas 2D · PWA | [↗](https://ezar.github.io/beat-painter/) |
 
 ---
 
